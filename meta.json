@@ -1,8 +1,8 @@
 {
-  "last_attempt_jst": "2026-12-28T01:12:09+09:00",
-  "last_error": "2026-12-28T01:12:09+09:00 HTTPError: HTTP Error 403: Forbidden",
+  "last_attempt_jst": "2026-12-28T10:16:14+09:00",
+  "last_error": "",
   "source_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications",
-  "last_success_jst": "2026-12-27T09:53:25+09:00",
+  "last_success_jst": "2026-12-28T10:16:14+09:00",
   "http_status": 200,
   "doc_modified": "Tue, 12/22/2026 - 00:00",
   "rows": 215,
