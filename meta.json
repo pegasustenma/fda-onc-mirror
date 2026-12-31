@@ -1,6 +1,6 @@
 {
-  "last_attempt_jst": "2026-12-31T02:01:18+09:00",
-  "last_error": "",
+  "last_attempt_jst": "2026-12-31T10:44:42+09:00",
+  "last_error": "2026-12-31T10:44:42+09:00 HTTPError: HTTP Error 404: Not Found",
   "source_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications",
   "last_success_jst": "2026-12-31T02:01:18+09:00",
   "http_status": 200,
