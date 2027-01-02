@@ -1,8 +1,8 @@
 {
-  "last_attempt_jst": "2027-01-02T11:00:16+09:00",
-  "last_error": "2027-01-02T11:00:16+09:00 HTTPError: HTTP Error 401: Unauthorized",
+  "last_attempt_jst": "2027-01-03T01:17:29+09:00",
+  "last_error": "",
   "source_url": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications",
-  "last_success_jst": "2027-01-02T02:27:07+09:00",
+  "last_success_jst": "2027-01-03T01:17:29+09:00",
   "http_status": 200,
   "doc_modified": "Tue, 12/22/2026 - 00:00",
   "rows": 215,
